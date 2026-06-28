@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.zip
+*.crx
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log

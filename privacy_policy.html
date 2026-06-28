@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SimpleAdBlocker — Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+      color: #333;
+      background: #fff;
+      max-width: 680px;
+      margin: 40px auto;
+      padding: 0 24px 40px;
+    }
+    h1 { font-size: 26px; font-weight: 700; margin-bottom: 6px; }
+    .subtitle { font-size: 13px; color: #777; margin-bottom: 32px; }
+    h2 { font-size: 18px; font-weight: 600; margin: 28px 0 10px; }
+    p { font-size: 14px; line-height: 1.7; margin-bottom: 10px; }
+    ul { margin: 8px 0 10px 20px; }
+    li { font-size: 14px; line-height: 1.7; margin-bottom: 4px; }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #e8f5e9;
+      color: #2e7d32;
+      border-radius: 4px;
+      padding: 8px 14px;
+      font-size: 14px;
+      font-weight: 500;
+      margin-bottom: 16px;
+    }
+    .badge::before { content: "✓"; font-size: 16px; }
+    .divider { border: none; border-top: 1px solid #e0e0e0; margin: 24px 0; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="subtitle">SimpleAdBlocker &nbsp;·&nbsp; Last updated: June 2026</p>
+
+  <div class="badge">The developer has disclosed that it will not collect or use your data.</div>
+
+  <p><strong>This developer declares that your data is:</strong></p>
+  <ul>
+    <li>Not being sold to third parties, outside of the approved use cases</li>
+    <li>Not being used or transferred for purposes that are unrelated to the item's core functionality</li>
+    <li>Not being used or transferred to determine creditworthiness or for lending purposes</li>
+  </ul>
+
+  <hr class="divider">
+
+  <h2>What data we collect</h2>
+  <p>
+    SimpleAdBlocker collects <strong>no personal data whatsoever</strong>. We do not log, transmit,
+    or store any information about you, your browsing history, or the websites you visit.
+  </p>
+
+  <h2>Local storage only</h2>
+  <p>
+    The only data stored by this extension is your four toggle preferences (on/off). These are saved
+    locally in your browser using <code>chrome.storage.sync</code>, which may sync to your signed-in
+    Google account (for convenience) but is never accessed by us.
+  </p>
+
+  <h2>Network requests</h2>
+  <p>
+    SimpleAdBlocker makes <strong>no outbound network requests</strong> of its own. It only uses
+    Chrome's built-in <code>declarativeNetRequest</code> API to silently block requests to known ad
+    networks — no data is sent anywhere in that process.
+  </p>
+
+  <h2>Permissions explained</h2>
+  <ul>
+    <li><strong>storage</strong> — save your toggle settings locally</li>
+    <li><strong>declarativeNetRequest</strong> — block ad-network requests using browser-native rules</li>
+    <li><strong>Host access (*://*.youtube.com/*, *://*/*)</strong> — required to apply ad-blocking rules and inject YouTube-specific CSS</li>
+  </ul>
+
+  <h2>Third-party services</h2>
+  <p>We use no third-party analytics, crash-reporting, or tracking services.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>
+    If this policy ever changes, the updated version will be bundled with the extension update and
+    reflected on our Chrome Web Store listing.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    Questions? Open an issue on our GitHub repository or contact us through the Chrome Web Store
+    support channel.
+  </p>
+</body>
+</html>

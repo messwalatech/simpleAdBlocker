@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SimpleAdBlocker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <img src="icons/icon16.png" class="header-icon" alt="">
+    <span class="title">SimpleAdBlocker</span>
+  </div>
+
+  <div class="content">
+    <div class="feature-row">
+      <div class="feature-info">
+        <span class="feature-label">Block YouTube Suggestions</span>
+        <span class="feature-desc">Hide end-screen &amp; pause overlays</span>
+      </div>
+      <label class="toggle" title="Toggle YouTube Suggestions blocking">
+        <input type="checkbox" id="blockYTSuggestions">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-info">
+        <span class="feature-label">Block YouTube Ads</span>
+        <span class="feature-desc">Skip &amp; remove in-video ads</span>
+      </div>
+      <label class="toggle" title="Toggle YouTube Ads blocking">
+        <input type="checkbox" id="blockYTAds">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-info">
+        <span class="feature-label">Block Ads</span>
+        <span class="feature-desc">Block ad networks on all websites</span>
+      </div>
+      <label class="toggle" title="Toggle website ad blocking">
+        <input type="checkbox" id="blockAds">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-info">
+        <span class="feature-label">Block YT Premium Ad</span>
+        <span class="feature-desc">Remove YouTube Premium promotions</span>
+      </div>
+      <label class="toggle" title="Toggle YouTube Premium ad blocking">
+        <input type="checkbox" id="blockYTPremiumAds">
+        <span class="slider"></span>
+      </label>
+    </div>
+  </div>
+
+  <div class="footer">
+    <a href="privacy_policy.html" target="_blank" class="privacy-link">Privacy Policy</a>
+    <span class="version">v1.0.0</span>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
